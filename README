@@ -1,0 +1,35 @@
+
+DIRECTORY
+----
+colour_quant.R 
+- Contains all functions
+- Tools to:
+  - Take PNG and quantize to n mean colours
+  - Produce quantized PNG
+  - Produce a PNG for each cluster, for use in laser cutter
+
+app.R
+- A shiny app. Look at how # of groups affects output before saving to drive
+
+playground.R
+- Swing, monkey bars, etc.
+- Used as a testing env 
+
+
+ACKNOWLEDGMENTS
+----
+Work largely based off Ryan Walker's blog post.
+(https://www.r-bloggers.com/2016/01/color-quantization-in-r/)
+
+The goal was to take above methods then transfer them to a tidy and functional 
+approach.
+
+
+FUTURE WORK
+----
+- Saving of both output types available through shiny UI
+- Functionality to reduce resolution by non-square shapes
+- Other grouping methods for visual comparison of algorithms
+
+  
+  
