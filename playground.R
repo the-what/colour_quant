@@ -1,7 +1,7 @@
 
 source("colour_quant.r")
-original_name <- "image"
-num_groups <- 1
+original_name <- "iceberg"
+num_groups <- 5
 
 image <- readPNG(paste0(original_name, ".png"))
 dimensions <- dim(image)

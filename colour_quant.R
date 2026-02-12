@@ -67,8 +67,16 @@ seperate_single_cluster <- function(partitioned_img_df, group) {
 
 # Save png to output folder
 save_image <- function(image, image_name) {
+  
   file_name <- paste0("./output/", image_name, ".png")
+  
+  if (!dir.exists("./output")) {
+    dir.create("./output")
+  }
+  
   writePNG(image, file_name)
+  
+  
 }
 
 #----
